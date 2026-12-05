@@ -2,7 +2,7 @@ const prompt = require("prompt-sync")();
 function num(number){
     var x ; 
     var sequence_list = []
-    number_1 = 0
+    number_1 = 0;
     var number_2 = 1;
     for( x = 0 ; x < number ; x++){
         sequence_list.push(number_1);
