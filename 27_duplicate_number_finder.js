@@ -28,7 +28,6 @@ function duplicate_number(number){
             count++;
         }
     }
-
     console.log(duplicate_list[x], "appears", count, "times");
 }
 }
